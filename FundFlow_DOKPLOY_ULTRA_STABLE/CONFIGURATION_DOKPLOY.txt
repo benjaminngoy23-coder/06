@@ -1,0 +1,29 @@
+FUNDFLOW — CONFIGURATION DOKPLOY RECOMMANDÉE
+
+1. Décompresser le ZIP.
+2. Déposer le CONTENU du dossier sur GitHub, pas le ZIP lui-même.
+3. Sur GitHub, app.py et Dockerfile doivent être visibles directement à la racine.
+
+Dans Dokploy :
+- Type de service : Application
+- Build Path : /
+- Build Type : Dockerfile
+- Dockerfile Path : Dockerfile
+- Docker Context Path : .
+- Docker Build Stage : laisser vide
+- Build Command / Start Command : laisser vides
+
+Variables d'environnement :
+PORT=8000
+DATA_DIR=/app/data
+
+Domaine :
+- Container Port : 8000
+- Path : /
+- Ne pas ajouter de port dans Advanced > Ports
+
+Persistance SQLite :
+- Ajouter un volume Dokploy
+- Mount Path : /app/data
+
+IMPORTANT : créer une nouvelle Application Dokploy ou supprimer les anciennes commandes et variables avant de redéployer.

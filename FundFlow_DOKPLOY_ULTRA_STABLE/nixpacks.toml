@@ -1,0 +1,10 @@
+providers = ["python"]
+
+[variables]
+PORT = "8000"
+DATA_DIR = "/app/data"
+PYTHONUNBUFFERED = "1"
+PYTHONDONTWRITEBYTECODE = "1"
+
+[start]
+cmd = "sh start.sh"

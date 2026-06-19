@@ -1,0 +1,1 @@
+# Aucun paquet externe : FundFlow utilise uniquement la bibliothèque standard Python.

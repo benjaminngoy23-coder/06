@@ -1,0 +1,15 @@
+VÉRIFICATIONS EFFECTUÉES
+
+- Syntaxe Python : OK
+- Démarrage HTTP : OK
+- Écoute sur 0.0.0.0 : OK
+- Port par défaut : 8000
+- Variable PORT prise en charge : OK
+- Création/écriture de la base SQLite : OK
+- Connexion administrateur : OK
+- Identifiants absents de la page de connexion : OK
+- Identifiants absents des logs de démarrage : OK
+- Dockerfile sans installation de dépendances : OK
+- Configuration Nixpacks : présente
+- Configuration Railpack : présente
+- Fichiers directement à la racine du ZIP : OK
